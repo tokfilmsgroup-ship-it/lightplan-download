@@ -1,2 +1,36 @@
-# lightplan-download
-LightPlan Studio: scarica l'app
+# LightPlan Studio
+
+Il programma per progettare luci, camere e set: pianta 2D, vista 3D, storyboard e schede tecniche.
+
+![Vista 3D di un set in LightPlan Studio](img/vista-3d.jpg)
+
+## Scarica l'app
+
+**[Scarica LightPlan Studio per Windows](https://github.com/tokfilmsgroup-ship-it/lightplan-download/releases/latest/download/LightPlan-Studio-Windows.zip)**
+
+Trovi tutte le versioni nella pagina [Versioni](https://github.com/tokfilmsgroup-ship-it/lightplan-download/releases).
+
+### Come si installa
+
+1. Scarica il file `LightPlan-Studio-Windows.zip`.
+2. Clic destro sul file, poi **Estrai tutto**.
+3. Apri la cartella estratta e fai doppio clic su **LightPlan Studio.exe**.
+
+**Se Windows mostra «Windows ha protetto il PC»:** clicca **Ulteriori informazioni**, poi **Esegui comunque**. L'avviso compare perché il programma è nuovo e non ancora conosciuto da Windows.
+
+## Prova gratis per 15 giorni
+
+L'app si usa completa per 15 giorni dal primo avvio. Poi chiede un codice di licenza. I progetti non si perdono: appena inserisci il codice, li ritrovi.
+
+## Il codice di licenza
+
+| Come | Prezzo | Cosa fare |
+| --- | --- | --- |
+| Hai comprato il libro | Incluso | Scrivi a tokfilmsgroup@gmail.com con nome, email e foto dello scontrino. Ricevi il codice entro 48 ore |
+| Compri solo l'app | 15 €, licenza a vita | Paga con [PayPal](https://paypal.me/tokfilmsgroup/15EUR) scegliendo «beni e servizi» e scrivi nella nota nome ed email, oppure scrivi a tokfilmsgroup@gmail.com per il bonifico. Ricevi il codice entro 24 ore |
+| Scuole e corsi | 99 € a classe per un semestre | Un solo codice per tutti gli studenti. Scrivi a tokfilmsgroup@gmail.com |
+| Laboratori | 149 € l'anno | Tutti i computer del laboratorio attivati insieme. Scrivi a tokfilmsgroup@gmail.com |
+
+Il codice è personale e funziona su tutti i tuoi computer. Per attivarlo apri **File → Licenza…**, incolla il codice e premi **Attiva la licenza**.
+
+![Pianta 2D di un set in LightPlan Studio](img/pianta-2d.jpg)

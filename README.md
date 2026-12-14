@@ -26,7 +26,7 @@ L'app si usa completa per 15 giorni dal primo avvio. Poi chiede un codice di lic
 
 | Come | Prezzo | Cosa fare |
 | --- | --- | --- |
-| Hai comprato il libro | Incluso | Scrivi a tokfilmsgroup@gmail.com con nome, email e foto dello scontrino. Ricevi il codice entro 48 ore |
+| Hai comprato «La forma perfetta» o «Il film di carta» | Incluso | Scrivi a tokfilmsgroup@gmail.com con nome, email e foto dello scontrino. Ricevi il codice entro 48 ore |
 | Compri solo l'app | 15 €, licenza a vita | Paga con [PayPal](https://paypal.me/tokfilmsgroup/15EUR) scegliendo «beni e servizi» e scrivi nella nota nome ed email, oppure scrivi a tokfilmsgroup@gmail.com per il bonifico. Ricevi il codice entro 24 ore |
 | Scuole e corsi | 99 € a classe per un semestre | Un solo codice per tutti gli studenti. Scrivi a tokfilmsgroup@gmail.com |
 | Laboratori | 149 € l'anno | Tutti i computer del laboratorio attivati insieme. Scrivi a tokfilmsgroup@gmail.com |

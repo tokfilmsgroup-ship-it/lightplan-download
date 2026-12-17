@@ -2,7 +2,7 @@
 
 Il programma per progettare luci, camere e set: pianta 2D, vista 3D, storyboard e schede tecniche.
 
-![Vista 3D di LightPlan Studio con personaggi fotorealistici e anteprima della camera](img/vista-3d.jpg)
+![LightPlan Studio con pianta 2D e vista 3D affiancate, personaggi fotorealistici](img/vista-3d.jpg)
 
 ## Scarica l'app
 

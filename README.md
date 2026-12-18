@@ -22,6 +22,8 @@ Trovi tutte le versioni nella pagina [Versioni](https://github.com/tokfilmsgroup
 
 L'app si usa completa per 15 giorni dal primo avvio. Poi chiede un codice di licenza. I progetti non si perdono: appena inserisci il codice, li ritrovi.
 
+Durante la prova le immagini e i video esportati escono al massimo a 1280 px e con la filigrana «LightPlan Studio – versione di prova», e i PDF e i documenti Word hanno la filigrana su ogni pagina. Con la licenza attiva le esportazioni escono a piena risoluzione e senza filigrana.
+
 ## Il codice di licenza
 
 | Come | Prezzo | Cosa fare |

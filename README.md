@@ -2,9 +2,21 @@
 
 Il programma per progettare luci, camere e set: pianta 2D, vista 3D, storyboard e schede tecniche.
 
+> [!IMPORTANT]
+> **📱 Sei sul telefono? LightPlan Studio è un programma per PC Windows.**
+> Non si installa su telefono o tablet. Il file pesa circa 500 MB: **apri questa pagina dal computer** per scaricarlo.
+>
+> Per ricordartelo: **[✉️ Mandati il link per email](mailto:?subject=LightPlan%20Studio%3A%20da%20scaricare%20sul%20PC&body=Apri%20questo%20link%20dal%20computer%20Windows%20per%20scaricare%20LightPlan%20Studio%3A%0Ahttps%3A//github.com/tokfilmsgroup-ship-it/lightplan-download)** (scrivi il tuo indirizzo e invia), oppure copia questo indirizzo e aprilo sul PC:
+>
+> ```
+> https://github.com/tokfilmsgroup-ship-it/lightplan-download
+> ```
+
 ![LightPlan Studio con pianta 2D e vista 3D affiancate, personaggi fotorealistici](img/vista-3d.jpg)
 
 ## Scarica l'app
+
+Solo per **PC Windows** (file zip di circa 500 MB). Dal telefono non funziona: [mandati il link per email](mailto:?subject=LightPlan%20Studio%3A%20da%20scaricare%20sul%20PC&body=Apri%20questo%20link%20dal%20computer%20Windows%20per%20scaricare%20LightPlan%20Studio%3A%0Ahttps%3A//github.com/tokfilmsgroup-ship-it/lightplan-download) e scaricalo dal computer.
 
 **[Scarica LightPlan Studio per Windows](https://github.com/tokfilmsgroup-ship-it/lightplan-download/releases/latest/download/LightPlan-Studio-Windows.zip)**
 
